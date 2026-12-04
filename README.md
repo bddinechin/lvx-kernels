@@ -1,7 +1,9 @@
 # lvx-kernels — standalone kernels as an LVX vectorization instrument
 
 Upstream: https://github.com/sergisiso/autovec-benchmark (`src/microkernels/`),
-BSD-3-Clause, three stacked notices — see `LICENSE.txt`. Published as Sergi
+translated from `46e029a` (2020-05-19, upstream `master`); `src/microkernels/`
+last changed upstream in `198726b` (2020-01-27), so either names the same
+sources. BSD-3-Clause, three stacked notices — see `LICENSE.txt`. Published as Sergi
 Siso, Wes Armour and Jeyarajan Thiyagalingam, *Evaluating Auto-Vectorizing
 Compilers through Objective Withdrawal of Useful Information*, ACM TACO 16(4),
 2019, [doi:10.1145/3356842](https://doi.org/10.1145/3356842).
