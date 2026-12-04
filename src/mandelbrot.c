@@ -30,7 +30,7 @@
  * turning it on is not neutral for LVX: an honoured `omp simd' sets
  * loop->safelen, which since lvx-gcc 1e89883136c survives into late RTL and
  * reaches the CMS dependence graph as a cross-iteration arc at that omega --
- * the machinery lvx-csw/docs/handoff-lvx-perf-tsvc.md records TSVC as unable
+ * the machinery lvx-csw/docs/cms-foundations.md section 7septies.4a records TSVC as unable
  * to reach, since TSVC carries no such pragmas.
  *
  * And note where upstream put it: on the *outer* `j' loop, with `i' nested

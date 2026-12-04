@@ -22,7 +22,8 @@
  * bounds and the non-aliasing are all compile-time facts; compiled the other,
  * none of them is.  That axis is what two separate findings in this project
  * arrived at the hard way -- PolyBench's mean 2.15x from `-DPOLYBENCH_USE_RESTRICT'
- * alone, and lvx-csw/docs/handoff-lvx-perf-tsvc.md wanting the three TSVC
+ * alone, and the TSVC request (lvx-csw/docs/cms-foundations.md, section
+ * 7novovicies.3) wanting the three TSVC
  * loops whose distances are symbolic -- and here it is a build flag.
  *
  * SPECIALIZE=1   mask contents, m and n are constants; pointers are restrict.

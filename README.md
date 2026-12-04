@@ -34,7 +34,7 @@ value is only a setting.
 *contents*, the loop bounds and the non-aliasing are compile-time facts; with
 `-DSPECIALIZE=0` none of them is. That axis is what this project has twice
 arrived at by accident — PolyBench's mean 2.15x from `-DPOLYBENCH_USE_RESTRICT`
-alone, and `lvx-csw/docs/handoff-lvx-perf-tsvc.md` wanting the three TSVC loops
+alone, and the TSVC request (`lvx-csw/docs/cms-foundations.md` §7novovicies.3) wanting the three TSVC loops
 whose dependence distances are symbolic — and here it is a build flag over a
 whole kernel.
 
